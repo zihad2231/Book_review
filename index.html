@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novella | Community Book Reviews</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">novella.</a>
+            <p class="tagline">Where stories find their echo.</p>
+        </div>
+    </header>
+
+    <main class="main-container">
+        
+        <section class="form-section">
+            <div class="card">
+                <h2>Log a New Read</h2>
+                <p class="subtitle">Share your thoughts with the literary community.</p>
+                
+                <form id="reviewForm">
+                    <div class="input-group">
+                        <label for="bookTitle">Book Title</label>
+                        <input type="text" id="bookTitle" placeholder="e.g., The Shadow of the Wind" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="bookAuthor">Author</label>
+                        <input type="text" id="bookAuthor" placeholder="e.g., Carlos Ruiz Zafón" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Your Rating</label>
+                        <div class="star-rating" id="starRating">
+                            <span class="star" data-value="1">&#9733;</span>
+                            <span class="star" data-value="2">&#9733;</span>
+                            <span class="star" data-value="3">&#9733;</span>
+                            <span class="star" data-value="4">&#9733;</span>
+                            <span class="star" data-value="5">&#9733;</span>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="bookFeedback">Your Review</label>
+                        <textarea id="bookFeedback" rows="5" placeholder="What moved you? What fell flat? Write your authentic thoughts..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Publish Review</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="feed-section">
+            <div class="feed-header">
+                <h2>Recent Reviews</h2>
+                <span id="reviewCount" class="badge">0 reviews</span>
+            </div>
+            
+            <div id="emptyState" class="empty-state">
+                <p>The shelves are empty. Be the first to leave a review!</p>
+            </div>
+
+            <div id="reviewsContainer" class="reviews-grid"></div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

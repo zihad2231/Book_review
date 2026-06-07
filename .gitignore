@@ -1,0 +1,10 @@
+﻿# Ignore common unwanted files
+node_modules/
+.env
+.DS_Store
+Thumbs.db
+.vscode/
+__pycache__/
+.ipynb_checkpoints/
+# OS files
+*.log
